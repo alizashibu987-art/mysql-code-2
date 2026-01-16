@@ -1,0 +1,15 @@
+create database angel;
+use angel;								
+select* from anna;
+
+	create database amma;
+    use amma;
+	
+   select * from achan      
+   select distinct(brand_name) from achan;
+   select distinct (model) from achan;
+   update achan set processor_brand='mediatek' where processor_brand='dimensity'
+
+# find out the data where the price is greater than 20000
+select * from achan where price> 200000;
+select max(price) from achan;
